@@ -1,0 +1,6 @@
+{
+  "name": "My School",
+  "description": "An elegant, interactive admissions and student life portal for My School, featuring applications, campus tour bookings, interactive club browsers, and social events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
